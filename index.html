@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Legal AI - AI-Powered Legal Intelligence</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <p class="mb-0"><i class="bi bi-lightning-charge-fill me-2"></i>Cut research time by 70% - Free trial for firms.</p>
+                </div>
+                <div class="col-md-4 text-end">
+                    <a href="#contact" class="btn btn-sm btn-gold">Start Free Trial</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <div class="logo-container">
+                    <div class="logo-icon-wrapper">
+                        <i class="bi bi-scale logo-main-icon"></i>
+                        <div class="logo-ai-badge">
+                            <i class="bi bi-cpu-fill"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="brand-text-wrapper">
+                    <span class="brand-text">Nexus</span>
+                    <span class="brand-subtext">Legal AI</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#demo">Demo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">AI-Powered Legal Intelligence</h1>
+                    <p class="hero-subtitle">Transform your legal practice with cutting-edge AI technology. Analyze documents, research case law, and verify citations in seconds—not hours.</p>
+                    <div class="hero-badges">
+                        <span class="badge"><i class="bi bi-shield-check"></i> Secure & Confidential</span>
+                        <span class="badge"><i class="bi bi-graph-up-arrow"></i> 70% Time Savings</span>
+                        <span class="badge"><i class="bi bi-award"></i> 99.8% Accuracy</span>
+                    </div>
+                    <div class="hero-cta mt-4">
+                        <a href="#demo" class="btn btn-gold btn-lg me-3">Try Document Analysis</a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg">Schedule Demo</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="demo-container">
+                        <div class="demo-header">
+                            <div class="demo-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="demo-title">Document Analysis Demo</span>
+                        </div>
+                        <div class="demo-content" id="demoContent">
+                            <div class="upload-area" id="uploadArea">
+                                <i class="bi bi-cloud-upload"></i>
+                                <p>Drag & drop your legal document here</p>
+                                <p class="small">or click to browse</p>
+                                <input type="file" id="fileInput" accept=".pdf,.doc,.docx" style="display: none;">
+                            </div>
+                            <div class="analysis-preview" id="analysisPreview" style="display: none;">
+                                <h5><i class="bi bi-file-text"></i> Document Analysis</h5>
+                                <div class="analysis-stats">
+                                    <div class="stat-item">
+                                        <span class="stat-value" id="pageCount">0</span>
+                                        <span class="stat-label">Pages</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-value" id="citationCount">0</span>
+                                        <span class="stat-label">Citations</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-value" id="analysisTime">0s</span>
+                                        <span class="stat-label">Analysis Time</span>
+                                    </div>
+                                </div>
+                                <div class="citation-preview mt-3">
+                                    <h6><i class="bi bi-link-45deg"></i> Citation Analysis</h6>
+                                    <div id="citationList"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2>Powerful Features for Modern Legal Practice</h2>
+                <p class="lead">Everything you need to streamline your legal research and document analysis</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-book"></i>
+                        </div>
+                        <h4>Case Law Research</h4>
+                        <p>Instantly search through millions of cases, statutes, and legal precedents. Our AI understands legal context and finds the most relevant cases for your matter.</p>
+                        <ul class="feature-list">
+                            <li><i class="bi bi-check-circle"></i> Real-time case updates</li>
+                            <li><i class="bi bi-check-circle"></i> Relevance scoring</li>
+                            <li><i class="bi bi-check-circle"></i> Citation network mapping</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-file-earmark-text"></i>
+                        </div>
+                        <h4>Contract Review</h4>
+                        <p>Automatically identify key clauses, potential risks, and non-standard terms. Get comprehensive analysis reports in minutes instead of hours.</p>
+                        <ul class="feature-list">
+                            <li><i class="bi bi-check-circle"></i> Clause extraction</li>
+                            <li><i class="bi bi-check-circle"></i> Risk assessment</li>
+                            <li><i class="bi bi-check-circle"></i> Comparison tools</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-link-45deg"></i>
+                        </div>
+                        <h4>Citation Checking</h4>
+                        <p>Verify citations, check for broken links, and ensure compliance with legal citation standards. Never submit a document with incorrect citations again.</p>
+                        <ul class="feature-list">
+                            <li><i class="bi bi-check-circle"></i> Auto-verification</li>
+                            <li><i class="bi bi-check-circle"></i> Format validation</li>
+                            <li><i class="bi bi-check-circle"></i> Broken link detection</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2>Trusted by Leading Law Firms</h2>
+                <p class="lead">See what legal professionals are saying about Nexus Legal AI</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"Nexus Legal AI has revolutionized our research process. What used to take our associates hours now takes minutes. The accuracy is remarkable."</p>
+                        <div class="testimonial-author">
+                            <strong>Sarah Mitchell</strong>
+                            <span>Partner, Mitchell & Associates</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"The citation checking feature alone has saved us countless hours of manual verification. It's like having a senior associate review every document."</p>
+                        <div class="testimonial-author">
+                            <strong>Robert Chen</strong>
+                            <span>Managing Partner, Chen Legal Group</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"Our contract review time has decreased by 75%. The AI catches things we might miss and provides comprehensive risk analysis. Game changer."</p>
+                        <div class="testimonial-author">
+                            <strong>Emily Rodriguez</strong>
+                            <span>Partner, Rodriguez & Partners</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="section-header text-center mb-5">
+                        <h2>Experience the Power of AI Legal Analysis</h2>
+                        <p class="lead">Upload a document to see real-time analysis and citation verification</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="section-header text-center mb-5">
+                        <h2>Start Your Free Trial Today</h2>
+                        <p class="lead">Join leading law firms using AI to transform their legal practice</p>
+                    </div>
+                    <div class="contact-card">
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Full Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Email Address" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Law Firm Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="tel" class="form-control" placeholder="Phone Number">
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control" rows="4" placeholder="Tell us about your legal practice needs"></textarea>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-gold btn-lg">Start Free Trial</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 Nexus Legal AI. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p class="mb-0">Developed by <a href="https://rivertheme.com/" target="_blank" class="footer-link"><strong>RiverTheme</strong></a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
